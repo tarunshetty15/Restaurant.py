@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Restaurant.py": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
